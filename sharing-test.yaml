@@ -1,0 +1,33 @@
+esphome:
+  name: sharing-test
+  friendly_name: Sharing-Test
+  # This will allow for (future) project identification,
+  # configuration and updates.
+  project:
+    name: esphome.sharing-test
+    version: "1.0"
+esp32:
+
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+# Enable logging
+logger:
+
+# Enable Home Assistant API
+api:
+
+ota:
+  - platform: esphome
+
+wifi:
+
+  # Enable fallback hotspot (captive portal) in case wifi connection fails
+  ap:
+    ssid: "Sharing-Test Fallback Hotspot"
+    password: "12345678"
+
+captive_portal:
+    
+
